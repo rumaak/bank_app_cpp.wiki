@@ -1,5 +1,5 @@
 ### General notes
-There are some notes a user might wish to know, which aren't obvious from the description on wiki / from the code. The [issue 23](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/issues/23) lists exactly those notes.
+There are some notes a user might wish to know, which aren't obvious from the description on wiki / from the code. This [issue](https://github.com/rumaak/bank_app_cpp/issues/1) lists exactly those notes.
 
 ### Alternative implementation
 The way this project implements the bank application functionality is by far not the only way. 
