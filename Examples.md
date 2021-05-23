@@ -11,7 +11,7 @@ Start the client. A login / registration window should appear - put in `user1` a
 
 Click `register`.
 
-![account_list_empty_user1](uploads/f48461f27c7ae51ae0bcbc7741bdeb4d/account_list_empty_user1.PNG)
+![account_list_empty_user1](https://github.com/rumaak/bank_app_cpp/blob/master/uploads/f48461f27c7ae51ae0bcbc7741bdeb4d/account_list_empty_user1.PNG)
 
 To create an account `acc1` for user `user1`, click on `Add account`, fill `acc1` as the name and click `Send`.
 
