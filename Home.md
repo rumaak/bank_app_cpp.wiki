@@ -2,17 +2,17 @@ This wiki contains the documentation of the project. See below for its individua
 
 ### User documentation
 Ideally read in this order.
-- [Annotation](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Annotation)
-- [Task specification](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Task-specification)
-- [Installation](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Installation)
-- [Functionality](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Functionality)
-- [Examples](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Examples)
+- [Annotation](https://github.com/rumaak/bank_app_cpp/wiki/Annotation)
+- [Task specification](https://github.com/rumaak/bank_app_cpp/wiki/Task-specification)
+- [Installation](https://github.com/rumaak/bank_app_cpp/wiki/Installation)
+- [Functionality](https://github.com/rumaak/bank_app_cpp/wiki/Functionality)
+- [Examples](https://github.com/rumaak/bank_app_cpp/wiki/Examples)
 
 ### Developer documentation
-- [Database schema](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Database-schema)
-- [Client API](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Client-API)
-- [Server API](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Server-API)
-- [Communication protocol](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Communication-protocol)
+- [Database schema](https://github.com/rumaak/bank_app_cpp/wiki/Database-schema)
+- [Client API](https://github.com/rumaak/bank_app_cpp/wiki/Client-API)
+- [Server API](https://github.com/rumaak/bank_app_cpp/wiki/Server-API)
+- [Communication protocol](https://github.com/rumaak/bank_app_cpp/wiki/Communication-protocol)
 
 ### Other
-- [Remarks](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Remarks)
+- [Remarks](https://github.com/rumaak/bank_app_cpp/wiki/Remarks)
