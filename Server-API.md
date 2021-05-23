@@ -136,7 +136,7 @@ Database
 - gatherPrevious(email, account, pairs)
 ```
 
-The `Database` class is a wrapper around the sqlite3 C/C++ library. It enables the use of methods (specified above) instead of explicitly writing SQL queries and also takes care of handling the query results. The reader is advised to read the [Database schema](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Database-schema) page before proceeding.
+The `Database` class is a wrapper around the sqlite3 C/C++ library. It enables the use of methods (specified above) instead of explicitly writing SQL queries and also takes care of handling the query results. The reader is advised to read the [Database schema](https://github.com/rumaak/bank_app_cpp/wiki/Database-schema) page before proceeding.
 
 The `setup` method has to be called on an instance before it is used; this method places the database in correct directory and checks whether all the necessary tables exist (and creates them if necessary).
 
