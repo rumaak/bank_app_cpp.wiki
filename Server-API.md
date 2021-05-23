@@ -4,11 +4,11 @@ Server API description.
 What are the individual parts of the program, what interfaces they provide, what functionality they serve.
 
 Sections:
-- [BankServer](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Server-API#bankserver)
-- [Database](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Server-API#database)
-- [MailClient](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Server-API#mailclient)
-- [Exceptions](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Server-API#exceptions)
-- [DTOs](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Server-API#account)
+- [BankServer](https://github.com/rumaak/bank_app_cpp/wiki/Server-API#bankserver)
+- [Database](https://github.com/rumaak/bank_app_cpp/wiki/Server-API#database)
+- [MailClient](https://github.com/rumaak/bank_app_cpp/wiki/Server-API#mailclient)
+- [Exceptions](https://github.com/rumaak/bank_app_cpp/wiki/Server-API#exceptions)
+- [DTOs](https://github.com/rumaak/bank_app_cpp/wiki/Server-API#account)
 
 ##### BankServer
 ```
