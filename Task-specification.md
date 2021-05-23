@@ -1,5 +1,5 @@
 # Semestral work task specification
-Identical to [draft](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/blob/master/semestral_work/draft.md).
+Identical to [draft](https://github.com/rumaak/bank_app_cpp/blob/master/draft.md).
 
 ### Bank client
 - client part
