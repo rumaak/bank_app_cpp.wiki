@@ -7,7 +7,7 @@ A running server is required for all the examples.
 ### Registration, account creation
 Start the client. A login / registration window should appear - put in `user1` and `passwd1` as email and password, respectively.
 
-[[https://github.com/rumaak/bank_app_cpp/tree/master/uploads/c67fe7c482e57ef0d27eb80df485fd61/register_user1.PNG]]
+![](https://github.com/rumaak/bank_app_cpp/tree/master/uploads/c67fe7c482e57ef0d27eb80df485fd61/register_user1.PNG)
 
 Click `register`.
 
