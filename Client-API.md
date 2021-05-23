@@ -4,13 +4,13 @@ Client API description.
 What are the individual parts of the program, what interfaces they provide, what functionality they serve.
 
 Sections:
-- [BankApp](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Client-API#bankapp)
-- [MainFrame](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Client-API#mainframe)
-- [AccountFrame](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Client-API#accountframe)
-- [Dialogs](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Client-API#accountinfodialog)
-- [ConnectionManager](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Client-API#connectionmanager)
-- [Validator](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Client-API#validator)
-- [DTOs](https://gitlab.mff.cuni.cz/teaching/nprg041/2020-21/zavoral/ruman/-/wikis/Client-API#account)
+- [BankApp](https://github.com/rumaak/bank_app_cpp/wiki/Client-API#bankapp)
+- [MainFrame](https://github.com/rumaak/bank_app_cpp/wiki/Client-API#mainframe)
+- [AccountFrame](https://github.com/rumaak/bank_app_cpp/wiki/Client-API#accountframe)
+- [Dialogs](https://github.com/rumaak/bank_app_cpp/wiki/Client-API#accountinfodialog)
+- [ConnectionManager](https://github.com/rumaak/bank_app_cpp/wiki/Client-API#connectionmanager)
+- [Validator](https://github.com/rumaak/bank_app_cpp/wiki/Client-API#validator)
+- [DTOs](https://github.com/rumaak/bank_app_cpp/wiki/Client-API#account)
 
 ##### BankApp
 ```
